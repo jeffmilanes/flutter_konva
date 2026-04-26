@@ -1,0 +1,23 @@
+name: konva
+description: Flutter seating-plan renderer for Konva-style API JSON.
+version: 0.1.0
+homepage: https://github.com/your-org/konva
+repository: https://github.com/your-org/konva
+issue_tracker: https://github.com/your-org/konva/issues
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  assets:
+    - assets/seating_plan.json
